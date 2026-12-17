@@ -1,19 +1,19 @@
 class Ito < Formula
   desc "A Lua script runner with a small standard library for inspecting and generating config files"
   homepage "https://github.com/denfren/ito"
-  version "0.8.0"
+  version "0.9.0"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/denfren/ito/releases/download/v0.8.0/ito-aarch64-apple-darwin.tar.gz"
-    sha256 "c6849e6dcd5f1eb34ae4cdf58caef47297ae3cd0a401ea2daa81525547229350"
+    url "https://github.com/denfren/ito/releases/download/v0.9.0/ito-aarch64-apple-darwin.tar.gz"
+    sha256 "9f0be81bd8a5fa904de8eb5ae2ad0df57dc0f9273269c979171ba675f634e1e2"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/denfren/ito/releases/download/v0.8.0/ito-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "9594a6a823d4935e2d63f8ee0d62f8368f4c53db4bc2f0af296067fc042976b8"
+      url "https://github.com/denfren/ito/releases/download/v0.9.0/ito-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "41feacdbfee1a6b472860a616c9e2997efa606170d79b1f83c89bdfd522aa108"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/denfren/ito/releases/download/v0.8.0/ito-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "23b3420067451adf9922598fcaf15a009ff5940722a0e1cce5ef954968411e62"
+      url "https://github.com/denfren/ito/releases/download/v0.9.0/ito-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "a87a7b734a6542d35f13d3db7ba9770f23dbb5b50fd53ac556e69d077f69d20e"
     end
   end
   license "MIT"
